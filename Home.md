@@ -1,0 +1,1 @@
+Welcome to the polarimeter wiki! Users with suggestions on how to improve the performance, capability or cost of the polarimeter are invited to contribute by adding their suggestions as new pages to this wiki.
